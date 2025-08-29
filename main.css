@@ -1,0 +1,30 @@
+.cat{
+   background-color: brown; 
+   text-align: center;
+}
+
+.dog{
+    background-color: black;
+    text-align: center;
+    border-radius: 14px;
+}
+
+.try{
+    color: white;
+   
+}
+
+.fly{
+    color: white;
+}
+
+.drink{
+    color: white;
+}
+.phone{
+    color: white;
+}
+
+.yellow{
+    color: white;
+}
